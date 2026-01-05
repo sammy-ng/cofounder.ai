@@ -1,0 +1,17 @@
+{
+  "selected_strategy": "build a cash-burn chart for these business metrics:\nsalaries: $600k per year\nrent: $5k per month\nmarketing: $10k per month\ncash balance $1m\ntimeline: 18months",
+  "action_plan": [
+    "Unit Economic Grounding",
+    "Cash Flow & Runway Modeling",
+    "Cap Table & Dilution Strategy",
+    "Cohort & Retention Analysis",
+    "Working Capital Optimization"
+  ],
+  "completed_tasks": [],
+  "last_intent": "cohort_interview",
+  "new_users": 10,
+  "churn_rate": 0.6,
+  "price": 100,
+  "ad_spend": 250,
+  "months": 18
+}
