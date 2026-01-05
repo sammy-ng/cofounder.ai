@@ -1,5 +1,11 @@
-.env
+# Environments
 venv/
-__pycache__/venv/
-.streamlit/secrets.toml # NEVER upload your API keys
+.env
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# System & Cache
 __pycache__/
+.DS_Store
+*.pyc
